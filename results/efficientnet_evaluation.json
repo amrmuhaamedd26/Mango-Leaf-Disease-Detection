@@ -1,0 +1,20 @@
+{
+    "model": "EfficientNetB0",
+    "test_images": 599,
+    "correct_predictions": 591,
+    "incorrect_predictions": 8,
+    "test_accuracy": 0.986644407345576,
+    "precision": 0.9867020771626034,
+    "recall": 0.9866666666666667,
+    "f1_score": 0.9865970686137986,
+    "test_loss": 0.021574418991804123,
+    "best_validation_accuracy": 0.9983360767364502,
+    "total_parameters": 4380587,
+    "trainable_parameters": 330504,
+    "epochs_completed": 15,
+    "best_epoch": 8,
+    "training_time_seconds": 97.5896909236908,
+    "inference_time_seconds": 7.098128774999985,
+    "inference_ms_per_image": 11.849964565943214,
+    "model_size_mb": 20.049381256103516
+}

@@ -1,0 +1,9 @@
+{
+    "model": "baseline",
+    "total_parameters": 110792,
+    "trainable_parameters": 110792,
+    "epochs_completed": 21,
+    "best_epoch": 14,
+    "best_validation_accuracy": 0.9450914859771729,
+    "training_time_seconds": 81.66184544563293
+}

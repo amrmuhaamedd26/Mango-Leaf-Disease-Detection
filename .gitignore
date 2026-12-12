@@ -1,0 +1,11 @@
+.venv/
+venv/
+mango_env/
+__pycache__/
+*.pyc
+.env
+results_cpu_backup/
+.gradio/
+.vscode/
+.DS_Store
+Paper(3).pdf

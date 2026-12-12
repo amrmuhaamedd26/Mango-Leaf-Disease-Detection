@@ -1,0 +1,9 @@
+{
+    "model": "efficientnet",
+    "total_parameters": 4380587,
+    "trainable_parameters": 330504,
+    "epochs_completed": 15,
+    "best_epoch": 8,
+    "best_validation_accuracy": 0.9983360767364502,
+    "training_time_seconds": 97.5896909236908
+}

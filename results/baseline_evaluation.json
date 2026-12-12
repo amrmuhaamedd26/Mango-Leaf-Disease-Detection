@@ -1,0 +1,20 @@
+{
+    "model": "Baseline CNN",
+    "test_images": 599,
+    "correct_predictions": 572,
+    "incorrect_predictions": 27,
+    "test_accuracy": 0.9549248747913188,
+    "precision": 0.9552912256877371,
+    "recall": 0.9550000000000001,
+    "f1_score": 0.9543197436732267,
+    "test_loss": 0.1624160259962082,
+    "best_validation_accuracy": 0.9450914859771729,
+    "total_parameters": 110792,
+    "trainable_parameters": 110792,
+    "epochs_completed": 21,
+    "best_epoch": 14,
+    "training_time_seconds": 81.66184544563293,
+    "inference_time_seconds": 0.7724246280000031,
+    "inference_ms_per_image": 1.289523585976633,
+    "model_size_mb": 1.313187599182129
+}

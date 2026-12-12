@@ -1,0 +1,9 @@
+{
+    "model": "paper_cnn",
+    "total_parameters": 5230664,
+    "trainable_parameters": 5224776,
+    "epochs_completed": 30,
+    "best_epoch": 28,
+    "best_validation_accuracy": 0.9900166392326355,
+    "training_time_seconds": 595.7994701862335
+}
